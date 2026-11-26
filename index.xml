@@ -5,12 +5,196 @@
     <link>/</link>
       <atom:link href="/index.xml" rel="self" type="application/rss+xml" />
     <description>Marcos A. G. García</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Wed, 08 Dec 2021 00:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Tue, 28 Jul 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>img/map[gravatar:%!s(bool=false) shape:circle]</url>
       <title>Marcos A. G. García</title>
       <link>/</link>
     </image>
+    
+    <item>
+      <title>A multi-axion model of inflation and dark matter</title>
+      <link>/publication/garcia-2026-rnj/</link>
+      <pubDate>Tue, 28 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2026-rnj/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Leptogenesis and Low Reheating Temperatures</title>
+      <link>/publication/garcia-2026-ulw/</link>
+      <pubDate>Thu, 09 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2026-ulw/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Gravitational waves from matter perturbations of spectator scalar fields</title>
+      <link>/publication/garcia-2026-hfd/</link>
+      <pubDate>Mon, 06 Apr 2026 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2026-hfd/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Fermion (non)reheating with a quartic inflaton potential</title>
+      <link>/publication/bhusal-2025-oqg/</link>
+      <pubDate>Thu, 18 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>/publication/bhusal-2025-oqg/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Gravitational waves from isocurvature perturbations of spectator scalar fields</title>
+      <link>/publication/garcia-2025-wmu/</link>
+      <pubDate>Wed, 03 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2025-wmu/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Constraints on Attractor Models of Inflation and Reheating from Planck, BICEP/Keck, ACT DR6, and SPT-3G Data</title>
+      <link>/publication/ellis-2025-zrf/</link>
+      <pubDate>Tue, 21 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>/publication/ellis-2025-zrf/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Deformations of Starobinsky inflation in no-scale SU(5) and SO(10) GUTs</title>
+      <link>/publication/ellis-2025-ieh/</link>
+      <pubDate>Mon, 18 Aug 2025 00:00:00 +0000</pubDate>
+      <guid>/publication/ellis-2025-ieh/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Gravitational waves from spectator scalar fields</title>
+      <link>/publication/garcia-2025-yit/</link>
+      <pubDate>Fri, 13 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2025-yit/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Scalar field fluctuations and the production of dark matter</title>
+      <link>/publication/garcia-2025-rut/</link>
+      <pubDate>Thu, 27 Feb 2025 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2025-rut/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Inflaton production of scalar dark matter through fluctuations and scattering</title>
+      <link>/publication/choi-2024-bdn/</link>
+      <pubDate>Mon, 10 Jun 2024 00:00:00 +0000</pubDate>
+      <guid>/publication/choi-2024-bdn/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Gravitational wave signatures of post-fragmentation reheating</title>
+      <link>/publication/garcia-2024-zir/</link>
+      <pubDate>Thu, 25 Apr 2024 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2024-zir/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Inflaton Decay in No-Scale Supergravity and Starobinsky-like Models</title>
+      <link>/publication/ema-2024-sit/</link>
+      <pubDate>Mon, 22 Apr 2024 00:00:00 +0000</pubDate>
+      <guid>/publication/ema-2024-sit/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Impact of dark sector preheating on CMB observables</title>
+      <link>/publication/garcia-2024-rwg/</link>
+      <pubDate>Thu, 07 Mar 2024 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2024-rwg/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Bare mass effects on the reheating process after inflation</title>
+      <link>/publication/clery-2024-dlk/</link>
+      <pubDate>Mon, 26 Feb 2024 00:00:00 +0000</pubDate>
+      <guid>/publication/clery-2024-dlk/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>The role of vectors in reheating</title>
+      <link>/publication/garcia-2023-obw/</link>
+      <pubDate>Fri, 24 Nov 2023 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2023-obw/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Spectral distortions from promising single and multifield inflationary models</title>
+      <link>/publication/baur-2023-naq/</link>
+      <pubDate>Thu, 19 Oct 2023 00:00:00 +0000</pubDate>
+      <guid>/publication/baur-2023-naq/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Effects of fragmentation on post-inflationary reheating</title>
+      <link>/publication/garcia-2023-dyf/</link>
+      <pubDate>Wed, 30 Aug 2023 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2023-dyf/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Reheating constraints and consistency relations of the Starobinsky model and some of its generalizations</title>
+      <link>/publication/garcia-2023-tkk/</link>
+      <pubDate>Tue, 27 Jun 2023 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2023-tkk/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Reheating after inflaton fragmentation</title>
+      <link>/publication/garcia-2023-eol/</link>
+      <pubDate>Tue, 13 Jun 2023 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2023-eol/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>New window into gravitationally produced scalar dark matter</title>
+      <link>/publication/garcia-2023-qab/</link>
+      <pubDate>Tue, 23 May 2023 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2023-qab/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Isocurvature constraints on scalar dark matter production from the inflaton</title>
+      <link>/publication/garcia-2023-awt/</link>
+      <pubDate>Mon, 13 Mar 2023 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2023-awt/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Primordial black holes and gravitational waves from dissipation during inflation</title>
+      <link>/publication/ballesteros-2022-hjk/</link>
+      <pubDate>Wed, 31 Aug 2022 00:00:00 +0000</pubDate>
+      <guid>/publication/ballesteros-2022-hjk/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Scalar dark matter production from preheating and structure formation constraints</title>
+      <link>/publication/garcia-2022-vwm/</link>
+      <pubDate>Fri, 17 Jun 2022 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2022-vwm/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>BICEP/Keck Constraints on Attractor Models of Inflation and Reheating</title>

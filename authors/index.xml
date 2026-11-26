@@ -5,12 +5,439 @@
     <link>/authors/</link>
       <atom:link href="/authors/index.xml" rel="self" type="application/rss+xml" />
     <description>Authors</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Wed, 08 Dec 2021 00:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Tue, 28 Jul 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>img/map[gravatar:%!s(bool=false) shape:circle]</url>
       <title>Authors</title>
       <link>/authors/</link>
     </image>
+    
+    <item>
+      <title>Hansel Gordillo-Ruiz</title>
+      <link>/authors/hansel-gordillo-ruiz/</link>
+      <pubDate>Tue, 28 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>/authors/hansel-gordillo-ruiz/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Marcos A. G. García</title>
+      <link>/authors/marcos-a.-g.-garcia/</link>
+      <pubDate>Tue, 28 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>/authors/marcos-a.-g.-garcia/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Raul Henriquez-Ortiz</title>
+      <link>/authors/raul-henriquez-ortiz/</link>
+      <pubDate>Tue, 28 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>/authors/raul-henriquez-ortiz/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Saul Ramos-Sanchez</title>
+      <link>/authors/saul-ramos-sanchez/</link>
+      <pubDate>Tue, 28 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>/authors/saul-ramos-sanchez/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Keith A. Olive</title>
+      <link>/authors/keith-a.-olive/</link>
+      <pubDate>Thu, 09 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>/authors/keith-a.-olive/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Stephen E. Henrich</title>
+      <link>/authors/stephen-e.-henrich/</link>
+      <pubDate>Thu, 09 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>/authors/stephen-e.-henrich/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Wenqi Ke</title>
+      <link>/authors/wenqi-ke/</link>
+      <pubDate>Thu, 09 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>/authors/wenqi-ke/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Angel Garcia-Vega</title>
+      <link>/authors/angel-garcia-vega/</link>
+      <pubDate>Mon, 06 Apr 2026 00:00:00 +0000</pubDate>
+      <guid>/authors/angel-garcia-vega/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Sarunas Verner</title>
+      <link>/authors/sarunas-verner/</link>
+      <pubDate>Mon, 06 Apr 2026 00:00:00 +0000</pubDate>
+      <guid>/authors/sarunas-verner/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Adriana G. Menkara</title>
+      <link>/authors/adriana-g.-menkara/</link>
+      <pubDate>Thu, 18 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>/authors/adriana-g.-menkara/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Ernesto Chávez M.</title>
+      <link>/authors/ernesto-chavez-m./</link>
+      <pubDate>Thu, 18 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>/authors/ernesto-chavez-m./</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Mathias Pierre</title>
+      <link>/authors/mathias-pierre/</link>
+      <pubDate>Thu, 18 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>/authors/mathias-pierre/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Nabeen Bhusal</title>
+      <link>/authors/nabeen-bhusal/</link>
+      <pubDate>Thu, 18 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>/authors/nabeen-bhusal/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>John Ellis</title>
+      <link>/authors/john-ellis/</link>
+      <pubDate>Tue, 21 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>/authors/john-ellis/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Dimitri V. Nanopoulos</title>
+      <link>/authors/dimitri-v.-nanopoulos/</link>
+      <pubDate>Mon, 18 Aug 2025 00:00:00 +0000</pubDate>
+      <guid>/authors/dimitri-v.-nanopoulos/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Natsumi Nagata</title>
+      <link>/authors/natsumi-nagata/</link>
+      <pubDate>Mon, 18 Aug 2025 00:00:00 +0000</pubDate>
+      <guid>/authors/natsumi-nagata/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Yann Mambrini</title>
+      <link>/authors/yann-mambrini/</link>
+      <pubDate>Thu, 27 Feb 2025 00:00:00 +0000</pubDate>
+      <guid>/authors/yann-mambrini/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Gongjun Choi</title>
+      <link>/authors/gongjun-choi/</link>
+      <pubDate>Mon, 10 Jun 2024 00:00:00 +0000</pubDate>
+      <guid>/authors/gongjun-choi/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Yohei Ema</title>
+      <link>/authors/yohei-ema/</link>
+      <pubDate>Mon, 22 Apr 2024 00:00:00 +0000</pubDate>
+      <guid>/authors/yohei-ema/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Aline Pereyra-Flores</title>
+      <link>/authors/aline-pereyra-flores/</link>
+      <pubDate>Thu, 07 Mar 2024 00:00:00 +0000</pubDate>
+      <guid>/authors/aline-pereyra-flores/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Simon Clery</title>
+      <link>/authors/simon-clery/</link>
+      <pubDate>Mon, 26 Feb 2024 00:00:00 +0000</pubDate>
+      <guid>/authors/simon-clery/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Kunio Kaneta</title>
+      <link>/authors/kunio-kaneta/</link>
+      <pubDate>Fri, 24 Nov 2023 00:00:00 +0000</pubDate>
+      <guid>/authors/kunio-kaneta/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Alexander Baur</title>
+      <link>/authors/alexander-baur/</link>
+      <pubDate>Thu, 19 Oct 2023 00:00:00 +0000</pubDate>
+      <guid>/authors/alexander-baur/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Mauricio Hernandez-Neri</title>
+      <link>/authors/mauricio-hernandez-neri/</link>
+      <pubDate>Thu, 19 Oct 2023 00:00:00 +0000</pubDate>
+      <guid>/authors/mauricio-hernandez-neri/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Jong-Hyun Yoon</title>
+      <link>/authors/jong-hyun-yoon/</link>
+      <pubDate>Wed, 30 Aug 2023 00:00:00 +0000</pubDate>
+      <guid>/authors/jong-hyun-yoon/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Mathieu Gross</title>
+      <link>/authors/mathieu-gross/</link>
+      <pubDate>Wed, 30 Aug 2023 00:00:00 +0000</pubDate>
+      <guid>/authors/mathieu-gross/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>A.M. Moran Colorado</title>
+      <link>/authors/a.m.-moran-colorado/</link>
+      <pubDate>Tue, 27 Jun 2023 00:00:00 +0000</pubDate>
+      <guid>/authors/a.m.-moran-colorado/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Gabriel Germán</title>
+      <link>/authors/gabriel-german/</link>
+      <pubDate>Tue, 27 Jun 2023 00:00:00 +0000</pubDate>
+      <guid>/authors/gabriel-german/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>R. Gonzalez Quaglia</title>
+      <link>/authors/r.-gonzalez-quaglia/</link>
+      <pubDate>Tue, 27 Jun 2023 00:00:00 +0000</pubDate>
+      <guid>/authors/r.-gonzalez-quaglia/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Alejandro Pérez Rodríguez</title>
+      <link>/authors/alejandro-perez-rodriguez/</link>
+      <pubDate>Wed, 31 Aug 2022 00:00:00 +0000</pubDate>
+      <guid>/authors/alejandro-perez-rodriguez/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Guillermo Ballesteros</title>
+      <link>/authors/guillermo-ballesteros/</link>
+      <pubDate>Wed, 31 Aug 2022 00:00:00 +0000</pubDate>
+      <guid>/authors/guillermo-ballesteros/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Julián Rey</title>
+      <link>/authors/julian-rey/</link>
+      <pubDate>Wed, 31 Aug 2022 00:00:00 +0000</pubDate>
+      <guid>/authors/julian-rey/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Emilian Dudas</title>
+      <link>/authors/emilian-dudas/</link>
+      <pubDate>Thu, 08 Apr 2021 00:00:00 +0000</pubDate>
+      <guid>/authors/emilian-dudas/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Marco Peloso</title>
+      <link>/authors/marco-peloso/</link>
+      <pubDate>Thu, 08 Apr 2021 00:00:00 +0000</pubDate>
+      <guid>/authors/marco-peloso/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title> A. Martín-Ruiz</title>
+      <link>/authors/a.-martin-ruiz/</link>
+      <pubDate>Thu, 28 May 2020 00:00:00 +0000</pubDate>
+      <guid>/authors/a.-martin-ruiz/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title> O. J. Franca</title>
+      <link>/authors/o.-j.-franca/</link>
+      <pubDate>Thu, 28 May 2020 00:00:00 +0000</pubDate>
+      <guid>/authors/o.-j.-franca/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Carlos A. Escobar</title>
+      <link>/authors/carlos-a.-escobar/</link>
+      <pubDate>Thu, 28 May 2020 00:00:00 +0000</pubDate>
+      <guid>/authors/carlos-a.-escobar/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Daniel Green</title>
+      <link>/authors/daniel-green/</link>
+      <pubDate>Fri, 24 Jan 2020 00:00:00 +0000</pubDate>
+      <guid>/authors/daniel-green/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Mustafa A. Amin</title>
+      <link>/authors/mustafa-a.-amin/</link>
+      <pubDate>Fri, 24 Jan 2020 00:00:00 +0000</pubDate>
+      <guid>/authors/mustafa-a.-amin/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title> others</title>
+      <link>/authors/others/</link>
+      <pubDate>Tue, 12 Mar 2019 00:00:00 +0000</pubDate>
+      <guid>/authors/others/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Scott G. Carlsten</title>
+      <link>/authors/scott-g.-carlsten/</link>
+      <pubDate>Mon, 25 Feb 2019 00:00:00 +0000</pubDate>
+      <guid>/authors/scott-g.-carlsten/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Eugene A. Lim</title>
+      <link>/authors/eugene-a.-lim/</link>
+      <pubDate>Mon, 19 Feb 2018 00:00:00 +0000</pubDate>
+      <guid>/authors/eugene-a.-lim/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Thomas Helfer</title>
+      <link>/authors/thomas-helfer/</link>
+      <pubDate>Mon, 19 Feb 2018 00:00:00 +0000</pubDate>
+      <guid>/authors/thomas-helfer/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Hong-Yi Xie</title>
+      <link>/authors/hong-yi-xie/</link>
+      <pubDate>Wed, 07 Jun 2017 00:00:00 +0000</pubDate>
+      <guid>/authors/hong-yi-xie/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Osmond Wen</title>
+      <link>/authors/osmond-wen/</link>
+      <pubDate>Wed, 07 Jun 2017 00:00:00 +0000</pubDate>
+      <guid>/authors/osmond-wen/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Jason L. Evans</title>
+      <link>/authors/jason-l.-evans/</link>
+      <pubDate>Thu, 31 Oct 2013 00:00:00 +0000</pubDate>
+      <guid>/authors/jason-l.-evans/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Alexander V. Turbiner</title>
+      <link>/authors/alexander-v.-turbiner/</link>
+      <pubDate>Wed, 16 Mar 2011 00:00:00 +0000</pubDate>
+      <guid>/authors/alexander-v.-turbiner/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>A. V. Turbiner</title>
+      <link>/authors/a.-v.-turbiner/</link>
+      <pubDate>Thu, 09 Dec 2010 00:00:00 +0000</pubDate>
+      <guid>/authors/a.-v.-turbiner/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>J. C. Lopez Vieyra</title>
+      <link>/authors/j.-c.-lopez-vieyra/</link>
+      <pubDate>Thu, 09 Dec 2010 00:00:00 +0000</pubDate>
+      <guid>/authors/j.-c.-lopez-vieyra/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>K. G. Boreskov</title>
+      <link>/authors/k.-g.-boreskov/</link>
+      <pubDate>Thu, 09 Dec 2010 00:00:00 +0000</pubDate>
+      <guid>/authors/k.-g.-boreskov/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>M. A. G. Garcia</title>
+      <link>/authors/m.-a.-g.-garcia/</link>
+      <pubDate>Thu, 09 Dec 2010 00:00:00 +0000</pubDate>
+      <guid>/authors/m.-a.-g.-garcia/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Alexander V Turbiner</title>
+      <link>/authors/alexander-v-turbiner/</link>
+      <pubDate>Tue, 09 Nov 2010 00:00:00 +0000</pubDate>
+      <guid>/authors/alexander-v-turbiner/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title></title>
+      <link>/authors/admin/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/authors/admin/</guid>
+      <description>&lt;DIV align=&#34;justify&#34;&gt;
+I&#39;m Marcos Alejandro García García, currently Tenure Track faculty at the Instituto de Física of the Universidad Nacional Autónoma de México. My research is primarily focused on the connection of particle physics and cosmology. This includes, among other things, the embedding of inflation into extensions of the Standard Model; the dynamics of dark matter production in the early Universe; the application of stochastic transport theory to inflation; the gravitational wave emission of the mergers of clumps of (axion) dark matter, and the phenomenology of Lorentz symmetry breaking.
+&lt;/DIV&gt;
+</description>
+    </item>
     
   </channel>
 </rss>

@@ -5,12 +5,20 @@
     <link>/authors/kunio-kaneta/</link>
       <atom:link href="/authors/kunio-kaneta/index.xml" rel="self" type="application/rss+xml" />
     <description>Kunio Kaneta</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Mon, 27 Sep 2021 00:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Fri, 24 Nov 2023 00:00:00 +0000</lastBuildDate>
     <image>
       <url>img/map[gravatar:%!s(bool=false) shape:circle]</url>
       <title>Kunio Kaneta</title>
       <link>/authors/kunio-kaneta/</link>
     </image>
+    
+    <item>
+      <title>The role of vectors in reheating</title>
+      <link>/publication/garcia-2023-obw/</link>
+      <pubDate>Fri, 24 Nov 2023 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2023-obw/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>Freeze-in from Preheating</title>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Yohei Ema | Marcos A. G. García</title>
+    <link>/authors/yohei-ema/</link>
+      <atom:link href="/authors/yohei-ema/index.xml" rel="self" type="application/rss+xml" />
+    <description>Yohei Ema</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Mon, 22 Apr 2024 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>img/map[gravatar:%!s(bool=false) shape:circle]</url>
+      <title>Yohei Ema</title>
+      <link>/authors/yohei-ema/</link>
+    </image>
+    
+    <item>
+      <title>Inflaton Decay in No-Scale Supergravity and Starobinsky-like Models</title>
+      <link>/publication/ema-2024-sit/</link>
+      <pubDate>Mon, 22 Apr 2024 00:00:00 +0000</pubDate>
+      <guid>/publication/ema-2024-sit/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

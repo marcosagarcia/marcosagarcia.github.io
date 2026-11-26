@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Nabeen Bhusal | Marcos A. G. García</title>
+    <link>/authors/nabeen-bhusal/</link>
+      <atom:link href="/authors/nabeen-bhusal/index.xml" rel="self" type="application/rss+xml" />
+    <description>Nabeen Bhusal</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Thu, 18 Dec 2025 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>img/map[gravatar:%!s(bool=false) shape:circle]</url>
+      <title>Nabeen Bhusal</title>
+      <link>/authors/nabeen-bhusal/</link>
+    </image>
+    
+    <item>
+      <title>Fermion (non)reheating with a quartic inflaton potential</title>
+      <link>/publication/bhusal-2025-oqg/</link>
+      <pubDate>Thu, 18 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>/publication/bhusal-2025-oqg/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

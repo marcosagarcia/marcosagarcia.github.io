@@ -5,12 +5,76 @@
     <link>/authors/mathias-pierre/</link>
       <atom:link href="/authors/mathias-pierre/index.xml" rel="self" type="application/rss+xml" />
     <description>Mathias Pierre</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Mon, 30 Nov 2020 00:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Thu, 18 Dec 2025 00:00:00 +0000</lastBuildDate>
     <image>
       <url>img/map[gravatar:%!s(bool=false) shape:circle]</url>
       <title>Mathias Pierre</title>
       <link>/authors/mathias-pierre/</link>
     </image>
+    
+    <item>
+      <title>Fermion (non)reheating with a quartic inflaton potential</title>
+      <link>/publication/bhusal-2025-oqg/</link>
+      <pubDate>Thu, 18 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>/publication/bhusal-2025-oqg/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Gravitational wave signatures of post-fragmentation reheating</title>
+      <link>/publication/garcia-2024-zir/</link>
+      <pubDate>Thu, 25 Apr 2024 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2024-zir/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Effects of fragmentation on post-inflationary reheating</title>
+      <link>/publication/garcia-2023-dyf/</link>
+      <pubDate>Wed, 30 Aug 2023 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2023-dyf/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Reheating after inflaton fragmentation</title>
+      <link>/publication/garcia-2023-eol/</link>
+      <pubDate>Tue, 13 Jun 2023 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2023-eol/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>New window into gravitationally produced scalar dark matter</title>
+      <link>/publication/garcia-2023-qab/</link>
+      <pubDate>Tue, 23 May 2023 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2023-qab/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Isocurvature constraints on scalar dark matter production from the inflaton</title>
+      <link>/publication/garcia-2023-awt/</link>
+      <pubDate>Mon, 13 Mar 2023 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2023-awt/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Primordial black holes and gravitational waves from dissipation during inflation</title>
+      <link>/publication/ballesteros-2022-hjk/</link>
+      <pubDate>Wed, 31 Aug 2022 00:00:00 +0000</pubDate>
+      <guid>/publication/ballesteros-2022-hjk/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Scalar dark matter production from preheating and structure formation constraints</title>
+      <link>/publication/garcia-2022-vwm/</link>
+      <pubDate>Fri, 17 Jun 2022 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2022-vwm/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>How warm are non-thermal relics? Lyman-$\alpha$ bounds on out-of-equilibrium dark matter</title>

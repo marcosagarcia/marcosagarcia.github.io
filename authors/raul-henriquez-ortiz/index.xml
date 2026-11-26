@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Raul Henriquez-Ortiz | Marcos A. G. García</title>
+    <link>/authors/raul-henriquez-ortiz/</link>
+      <atom:link href="/authors/raul-henriquez-ortiz/index.xml" rel="self" type="application/rss+xml" />
+    <description>Raul Henriquez-Ortiz</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Tue, 28 Jul 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>img/map[gravatar:%!s(bool=false) shape:circle]</url>
+      <title>Raul Henriquez-Ortiz</title>
+      <link>/authors/raul-henriquez-ortiz/</link>
+    </image>
+    
+    <item>
+      <title>A multi-axion model of inflation and dark matter</title>
+      <link>/publication/garcia-2026-rnj/</link>
+      <pubDate>Tue, 28 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2026-rnj/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Spectral distortions from promising single and multifield inflationary models</title>
+      <link>/publication/baur-2023-naq/</link>
+      <pubDate>Thu, 19 Oct 2023 00:00:00 +0000</pubDate>
+      <guid>/publication/baur-2023-naq/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

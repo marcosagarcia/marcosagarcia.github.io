@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Simon Clery | Marcos A. G. García</title>
+    <link>/authors/simon-clery/</link>
+      <atom:link href="/authors/simon-clery/index.xml" rel="self" type="application/rss+xml" />
+    <description>Simon Clery</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Mon, 26 Feb 2024 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>img/map[gravatar:%!s(bool=false) shape:circle]</url>
+      <title>Simon Clery</title>
+      <link>/authors/simon-clery/</link>
+    </image>
+    
+    <item>
+      <title>Bare mass effects on the reheating process after inflation</title>
+      <link>/publication/clery-2024-dlk/</link>
+      <pubDate>Mon, 26 Feb 2024 00:00:00 +0000</pubDate>
+      <guid>/publication/clery-2024-dlk/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

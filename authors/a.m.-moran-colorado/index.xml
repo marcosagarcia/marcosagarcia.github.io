@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>A.M. Moran Colorado | Marcos A. G. García</title>
+    <link>/authors/a.m.-moran-colorado/</link>
+      <atom:link href="/authors/a.m.-moran-colorado/index.xml" rel="self" type="application/rss+xml" />
+    <description>A.M. Moran Colorado</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Tue, 27 Jun 2023 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>img/map[gravatar:%!s(bool=false) shape:circle]</url>
+      <title>A.M. Moran Colorado</title>
+      <link>/authors/a.m.-moran-colorado/</link>
+    </image>
+    
+    <item>
+      <title>Reheating constraints and consistency relations of the Starobinsky model and some of its generalizations</title>
+      <link>/publication/garcia-2023-tkk/</link>
+      <pubDate>Tue, 27 Jun 2023 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2023-tkk/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

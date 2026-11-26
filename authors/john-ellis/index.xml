@@ -5,12 +5,28 @@
     <link>/authors/john-ellis/</link>
       <atom:link href="/authors/john-ellis/index.xml" rel="self" type="application/rss+xml" />
     <description>John Ellis</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Wed, 08 Dec 2021 00:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Tue, 21 Oct 2025 00:00:00 +0000</lastBuildDate>
     <image>
       <url>img/map[gravatar:%!s(bool=false) shape:circle]</url>
       <title>John Ellis</title>
       <link>/authors/john-ellis/</link>
     </image>
+    
+    <item>
+      <title>Constraints on Attractor Models of Inflation and Reheating from Planck, BICEP/Keck, ACT DR6, and SPT-3G Data</title>
+      <link>/publication/ellis-2025-zrf/</link>
+      <pubDate>Tue, 21 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>/publication/ellis-2025-zrf/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Deformations of Starobinsky inflation in no-scale SU(5) and SO(10) GUTs</title>
+      <link>/publication/ellis-2025-ieh/</link>
+      <pubDate>Mon, 18 Aug 2025 00:00:00 +0000</pubDate>
+      <guid>/publication/ellis-2025-ieh/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>BICEP/Keck Constraints on Attractor Models of Inflation and Reheating</title>

@@ -5,12 +5,100 @@
     <link>/authors/sarunas-verner/</link>
       <atom:link href="/authors/sarunas-verner/index.xml" rel="self" type="application/rss+xml" />
     <description>Sarunas Verner</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Wed, 08 Dec 2021 00:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Mon, 06 Apr 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>img/map[gravatar:%!s(bool=false) shape:circle]</url>
       <title>Sarunas Verner</title>
       <link>/authors/sarunas-verner/</link>
     </image>
+    
+    <item>
+      <title>Gravitational waves from matter perturbations of spectator scalar fields</title>
+      <link>/publication/garcia-2026-hfd/</link>
+      <pubDate>Mon, 06 Apr 2026 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2026-hfd/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Gravitational waves from isocurvature perturbations of spectator scalar fields</title>
+      <link>/publication/garcia-2025-wmu/</link>
+      <pubDate>Wed, 03 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2025-wmu/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Constraints on Attractor Models of Inflation and Reheating from Planck, BICEP/Keck, ACT DR6, and SPT-3G Data</title>
+      <link>/publication/ellis-2025-zrf/</link>
+      <pubDate>Tue, 21 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>/publication/ellis-2025-zrf/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Gravitational waves from spectator scalar fields</title>
+      <link>/publication/garcia-2025-yit/</link>
+      <pubDate>Fri, 13 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2025-yit/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Scalar field fluctuations and the production of dark matter</title>
+      <link>/publication/garcia-2025-rut/</link>
+      <pubDate>Thu, 27 Feb 2025 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2025-rut/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Inflaton production of scalar dark matter through fluctuations and scattering</title>
+      <link>/publication/choi-2024-bdn/</link>
+      <pubDate>Mon, 10 Jun 2024 00:00:00 +0000</pubDate>
+      <guid>/publication/choi-2024-bdn/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Inflaton Decay in No-Scale Supergravity and Starobinsky-like Models</title>
+      <link>/publication/ema-2024-sit/</link>
+      <pubDate>Mon, 22 Apr 2024 00:00:00 +0000</pubDate>
+      <guid>/publication/ema-2024-sit/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>The role of vectors in reheating</title>
+      <link>/publication/garcia-2023-obw/</link>
+      <pubDate>Fri, 24 Nov 2023 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2023-obw/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>New window into gravitationally produced scalar dark matter</title>
+      <link>/publication/garcia-2023-qab/</link>
+      <pubDate>Tue, 23 May 2023 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2023-qab/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Isocurvature constraints on scalar dark matter production from the inflaton</title>
+      <link>/publication/garcia-2023-awt/</link>
+      <pubDate>Mon, 13 Mar 2023 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2023-awt/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Scalar dark matter production from preheating and structure formation constraints</title>
+      <link>/publication/garcia-2022-vwm/</link>
+      <pubDate>Fri, 17 Jun 2022 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2022-vwm/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>BICEP/Keck Constraints on Attractor Models of Inflation and Reheating</title>

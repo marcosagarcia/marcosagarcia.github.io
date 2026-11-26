@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Alexander Baur | Marcos A. G. García</title>
+    <link>/authors/alexander-baur/</link>
+      <atom:link href="/authors/alexander-baur/index.xml" rel="self" type="application/rss+xml" />
+    <description>Alexander Baur</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Thu, 19 Oct 2023 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>img/map[gravatar:%!s(bool=false) shape:circle]</url>
+      <title>Alexander Baur</title>
+      <link>/authors/alexander-baur/</link>
+    </image>
+    
+    <item>
+      <title>Spectral distortions from promising single and multifield inflationary models</title>
+      <link>/publication/baur-2023-naq/</link>
+      <pubDate>Thu, 19 Oct 2023 00:00:00 +0000</pubDate>
+      <guid>/publication/baur-2023-naq/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

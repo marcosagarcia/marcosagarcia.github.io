@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>R. Gonzalez Quaglia | Marcos A. G. García</title>
+    <link>/authors/r.-gonzalez-quaglia/</link>
+      <atom:link href="/authors/r.-gonzalez-quaglia/index.xml" rel="self" type="application/rss+xml" />
+    <description>R. Gonzalez Quaglia</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Tue, 27 Jun 2023 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>img/map[gravatar:%!s(bool=false) shape:circle]</url>
+      <title>R. Gonzalez Quaglia</title>
+      <link>/authors/r.-gonzalez-quaglia/</link>
+    </image>
+    
+    <item>
+      <title>Reheating constraints and consistency relations of the Starobinsky model and some of its generalizations</title>
+      <link>/publication/garcia-2023-tkk/</link>
+      <pubDate>Tue, 27 Jun 2023 00:00:00 +0000</pubDate>
+      <guid>/publication/garcia-2023-tkk/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>
